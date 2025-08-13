@@ -18,7 +18,7 @@ export default function Hero({ children, isMobileMenuOpen }) {
       >
         {!isMobileMenuOpen ? (
           <div className="border-2 border-white sm:max-w-xl md:max-w-2xl">
-            <h1 className="py-6 pl-6 text-3xl font-thin text-white xs:text-5xl sm:py-10 sm:pl-10 sm:text-5xl md:py-12 md:pl-12 md:text-6xl lg:text-7xl">
+            <h1 className="py-6 pl-6 pr-24 text-3xl font-thin text-white xs:text-5xl xs:pr-48 sm:py-10 sm:pl-10 sm:text-5xl md:py-12 md:pl-12 md:text-6xl lg:text-6xl">
               IMMERSIVE EXPERIENCES THAT DELIVER
             </h1>
           </div>

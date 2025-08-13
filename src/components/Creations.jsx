@@ -38,7 +38,7 @@ export default function Creations() {
 
   return (
     <div className="mb-32 mt-32">
-      <div className="container mx-auto mb-24 max-w-screen-lg px-8 text-center md:flex md:justify-between">
+      <div className="container mx-auto mb-16 max-w-screen-lg px-8 text-center md:flex md:justify-between">
         <h2 className="self-end text-4xl font-extralight">OUR CREATIONS</h2>
         <button className="hidden border-2 border-black px-8 py-2 text-lg font-medium transition-all duration-300 hover:bg-black hover:text-white md:block">
           SEE ALL

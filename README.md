@@ -36,8 +36,8 @@ Desktop
 
 ### Links
 
-- Solution URL: [here](https://your-solution-url.com)
-- Live Site URL: [here](https://your-live-site-url.com)
+- Solution URL: [here](https://www.frontendmentor.io/solutions/responsive-loopstudios-landing-page-main-DffqK1QkV-)
+- Live Site URL: [here](https://www.frontendmentor.io/challenges/loopstudios-landing-page-N88J5Onjw)
 
 ## My process
 
